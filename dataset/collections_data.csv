@@ -1,0 +1,4 @@
+Customer_ID,Region,Channel,Due_Amount,Collected_Amount,Payment_Status,Date
+1001,South,SMS,5000,3000,Partial,2024-01-02
+1002,North,Email,7000,7000,Paid,2024-01-03
+1003,East,Call,4000,0,Overdue,2024-01-04
